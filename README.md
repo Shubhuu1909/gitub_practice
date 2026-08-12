@@ -1,4 +1,4 @@
 "# Git Practice" 
 # Git Practice
 
-Learning Git and GitHub step by step.
+Learning Git and GitHub from feature-about branch.
